@@ -3,6 +3,8 @@
 
 ## 大模型驱动的下一代药物发现与设计体系
 
+![1](Fig/1.png)
+
 
 ## 一、项目背景 
 
@@ -44,7 +46,7 @@
 
 构建一套从 算法 → 分子 → 靶点 → 药物设计 → 自动化智能体 的完整技术闭环。
 
-
+![1](Fig/3.png)
 
 ## 二、2.0的核心愿景
 
@@ -94,6 +96,10 @@ Target → Molecule → Evaluation → Optimization → Feedback → Next Genera
 
 
 
+![1](Fig/4.png)
+
+
+
 ### 2. 模型层：AI能力核心
 
 #### 分子层（Molecule Level）
@@ -121,7 +127,7 @@ Target → Molecule → Evaluation → Optimization → Feedback → Next Genera
 
 这一层解决的是：**设计与预测能力**
 
-
+![1](Fig/5.png)
 
 ### 3. 大模型层（Foundation Model Layer）
 
